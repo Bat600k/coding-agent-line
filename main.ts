@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Before you say done: check each new API call against the installed library version, run the tests and quote the output, and list anything you could not verify.";
+  "Before you say done: confirm each new API call exists in the installed library version, run the tests and quote the output, and list anything you could not verify.";
 
 if (LINE.length < 1 || LINE.length > 200) {
   throw new Error(`entry must be 1-200 characters, got ${LINE.length}`);

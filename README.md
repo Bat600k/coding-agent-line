@@ -6,7 +6,7 @@
 
 A tiny program that writes one system-prompt line for AI coding agents to `/output/entry.txt`. The line closes the three loops agents most often skip before claiming success: checking an API against the installed library, running the tests, and saying what was not verified.
 
-> Before you say done: check each new API call against the installed library version, run the tests and quote the output, and list anything you could not verify.
+> Before you say done: confirm each new API call exists in the installed library version, run the tests and quote the output, and list anything you could not verify.
 
 ## Run it
 
